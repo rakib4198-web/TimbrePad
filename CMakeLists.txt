@@ -5,7 +5,7 @@ set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>")
 include(FetchContent)
 FetchContent_Declare(JUCE GIT_REPOSITORY https://github.com/juce-framework/JUCE.git GIT_TAG 8.0.4)
 FetchContent_MakeAvailable(JUCE)
-juce_add_plugin(TimbrePad PRODUCT_NAME "TimbrePad" FORMATS VST3 Standalone
+juce_add_plugin(TimbrePad PRODUCT_NAME "TimbrePad" COMPANY_NAME "Rakib Rafi Music" FORMATS VST3 Standalone
   PLUGIN_MANUFACTURER_CODE Tmbr PLUGIN_CODE Tpd1 NEEDS_MIDI_INPUT TRUE
   MICROPHONE_PERMISSION_ENABLED TRUE VST3_CATEGORIES Fx)
 target_sources(TimbrePad PRIVATE Source/Plugin.cpp)
